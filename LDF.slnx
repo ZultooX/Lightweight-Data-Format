@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Console/Console.vcxproj" Id="e90515ba-9f59-4a6f-9529-c17da3d48235" />
+  <Project Path="Lightweight-Data-Framework/Lightweight-Data-Framework.vcxproj" Id="c30e7b8f-5b83-4c34-b8df-3a38fc5a39e4" />
+</Solution>

@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="ldf\schema\DataSchema.h">
+      <Filter>ldf\Schema</Filter>
+    </ClInclude>
+    <ClInclude Include="ldf\schema\Field.h">
+      <Filter>ldf\Schema</Filter>
+    </ClInclude>
+    <ClInclude Include="ldf\Document\Document.h">
+      <Filter>ldf\Document</Filter>
+    </ClInclude>
+    <ClInclude Include="ldf\ldf.hpp">
+      <Filter>ldf</Filter>
+    </ClInclude>
+    <ClInclude Include="ldf\Document\Value.h">
+      <Filter>ldf\Document</Filter>
+    </ClInclude>
+    <ClInclude Include="ldf\Document\DocumentEntry.h">
+      <Filter>ldf\Document</Filter>
+    </ClInclude>
+    <ClInclude Include="ldf\Parser\TypeParser.h">
+      <Filter>ldf\Parser</Filter>
+    </ClInclude>
+    <ClInclude Include="ldf\Parser\TypeParser.hpp">
+      <Filter>ldf\Parser</Filter>
+    </ClInclude>
+    <ClInclude Include="ldf\Reader\Reader.h">
+      <Filter>ldf\Reader</Filter>
+    </ClInclude>
+    <ClInclude Include="ldf\Document\UnstructuredDocument.h">
+      <Filter>ldf\Document</Filter>
+    </ClInclude>
+    <ClInclude Include="ldf\Writer\BaseWriter.h">
+      <Filter>ldf\Writer</Filter>
+    </ClInclude>
+    <ClInclude Include="ldf\Writer\TokenizedWriter.h">
+      <Filter>ldf\Writer</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ldf\Document\Document.cpp">
+      <Filter>ldf\Document</Filter>
+    </ClCompile>
+    <ClCompile Include="ldf\Document\Value.cpp">
+      <Filter>ldf\Document</Filter>
+    </ClCompile>
+    <ClCompile Include="ldf\Document\DocumentEntry.cpp">
+      <Filter>ldf\Document</Filter>
+    </ClCompile>
+    <ClCompile Include="ldf\Reader\Reader.cpp">
+      <Filter>ldf\Reader</Filter>
+    </ClCompile>
+    <ClCompile Include="ldf\Document\UnstructuredDocument.cpp">
+      <Filter>ldf\Document</Filter>
+    </ClCompile>
+    <ClCompile Include="ldf\Writer\BaseWriter.cpp">
+      <Filter>ldf\Writer</Filter>
+    </ClCompile>
+    <ClCompile Include="ldf\Writer\TokenizedWriter.cpp">
+      <Filter>ldf\Writer</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="ldf">
+      <UniqueIdentifier>{cf2624f2-2fc7-422d-acd1-9f3f9e4ada34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ldf\Schema">
+      <UniqueIdentifier>{b24712d3-11fe-4290-aa3c-fb8b0aa4853b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ldf\Document">
+      <UniqueIdentifier>{787d7074-3647-4aaf-9614-e97c2ff3d93c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ldf\Parser">
+      <UniqueIdentifier>{9c4c7d50-aa00-4136-a6a2-757051cb96e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ldf\Reader">
+      <UniqueIdentifier>{3e5fbcf4-21ef-4e85-9bd6-6145c81b39a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ldf\Writer">
+      <UniqueIdentifier>{b75ee93d-03f4-4961-bd82-8d71fd9be429}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ldf\schema\DataSchema.inl">
+      <Filter>ldf\Schema</Filter>
+    </None>
+  </ItemGroup>
+</Project>
